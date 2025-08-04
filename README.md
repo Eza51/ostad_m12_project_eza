@@ -12,12 +12,16 @@ This repository contains the submission for **Module 12 Assignment** as per the 
 
 ## 🎥 Project Presentation Video (Google Drive)
 Link: [Watch Project Demo (Google Drive)](https://drive.google.com/drive/folders/1KpCqKBzDHrcv7gCTXXnN0tdsaVcsLNkg?usp=sharing)
+https://drive.google.com/drive/folders/1KpCqKBzDHrcv7gCTXXnN0tdsaVcsLNkg?usp=sharing
 
 ---
 
 ## 📺 Optional YouTube Video Links
 - [Task 1 - Registration Form Demo (YouTube)](https://youtu.be/Wn-Nm0Levhg)
 - [Task 2 - Task Manager Demo (YouTube)](https://youtu.be/OOUL0VRQvhk)
+- https://youtu.be/Wn-Nm0Levhg
+- https://youtu.be/OOUL0VRQvhk
+
 
 ---
 
